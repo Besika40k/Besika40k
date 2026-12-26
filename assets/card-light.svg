@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 440" role="img" aria-labelledby="t"><title id="t">Besik Meskhia. Role: Front-end developer, CS student. Work: Web programmer at KIU. Teaching: Robotics and coding, ages 7 to 16. Location: Kutaisi, Georgia. Stack: TypeScript, React, Next.js, Tailwind. Also: .NET, PyTorch, Firebase. Speaks: Georgian, English, Russian. 22 public repos, 1339 contributions in the last year.</title>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 440" role="img" aria-labelledby="t"><title id="t">Besik Meskhia. Role: Front-end developer, CS student. Work: Web programmer at KIU. Teaching: Robotics and coding, ages 7 to 16. Location: Kutaisi, Georgia. Stack: TypeScript, React, Next.js, Tailwind. Also: .NET, PyTorch, Firebase. Speaks: Georgian, English, Russian. 23 public repos, 1341 contributions in the last year.</title>
 <style>text{font-family:"JetBrains Mono",ui-monospace,SFMono-Regular,Menlo,Consolas,"DejaVu Sans Mono",monospace;font-size:15px}text[font-size="12"]{font-size:12px}.r text{font-size:12px;text-anchor:middle}.s{animation:p 12s linear infinite}@keyframes p{0%,100%{opacity:1}55%{opacity:.42}}@media(prefers-reduced-motion:reduce){.s{animation:none}}</style>
 <rect width="900" height="440" fill="#f5f8fa"/><rect x="8.5" y="8.5" width="883" height="423" fill="none" stroke="#c5d1da"/>
 <g fill="none" stroke="#526a7c" stroke-width="2"><path d="M24 8H8V24"/><path d="M876 8H892V24"/><path d="M24 432H8V416"/><path d="M876 432H892V416"/></g>
@@ -14,13 +14,13 @@
 <text x="350" y="226" fill="#ad5200">Speaks</text><text x="490" y="226" fill="#2b3c4a">Georgian, English, Russian</text>
 <text x="350" y="264" font-weight="700" fill="#0b1520">github</text><path d="M420.4 259H868" stroke="#c5d1da"/>
 <text x="350" y="292" fill="#ad5200">Uptime</text><text x="490" y="292" fill="#2b3c4a">2 years, 3 months</text>
-<text x="350" y="316" fill="#ad5200">Repos</text><text x="490" y="316" fill="#2b3c4a">22 public</text>
-<text x="350" y="340" fill="#ad5200">Activity</text><text x="490" y="340" fill="#2b3c4a">1,339 contributions in a year</text>
-<rect x="350.0" y="366" width="277.3" height="8" fill="#d06a0c"/>
-<rect x="629.3" y="366" width="73.9" height="8" fill="#33495a"/>
-<rect x="705.1" y="366" width="34.4" height="8" fill="#5f8199"/>
-<rect x="741.5" y="366" width="32.8" height="8" fill="#92aabb"/>
-<rect x="776.3" y="366" width="89.7" height="8" fill="#c3d0d9"/>
+<text x="350" y="316" fill="#ad5200">Repos</text><text x="490" y="316" fill="#2b3c4a">23 public</text>
+<text x="350" y="340" fill="#ad5200">Activity</text><text x="490" y="340" fill="#2b3c4a">1,341 contributions in a year</text>
+<rect x="350.0" y="366" width="276.5" height="8" fill="#d06a0c"/>
+<rect x="628.5" y="366" width="75.1" height="8" fill="#33495a"/>
+<rect x="705.6" y="366" width="34.3" height="8" fill="#5f8199"/>
+<rect x="741.9" y="366" width="32.7" height="8" fill="#92aabb"/>
+<rect x="776.5" y="366" width="89.5" height="8" fill="#c3d0d9"/>
 <rect x="350" y="385" width="9" height="9" fill="#d06a0c"/><text x="364" y="394" font-size="12" fill="#566b7b">TypeScript 54%</text>
 <rect x="478.2" y="385" width="9" height="9" fill="#33495a"/><text x="492.2" y="394" font-size="12" fill="#566b7b">JavaScript 15%</text>
 <rect x="606.4" y="385" width="9" height="9" fill="#5f8199"/><text x="620.4" y="394" font-size="12" fill="#566b7b">SCSS 7%</text>
